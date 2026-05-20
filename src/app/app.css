@@ -1,0 +1,152 @@
+:host {
+  display: block;
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: #e5e5e5;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.nombre {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  color: #666;
+  margin: 0.5rem 0 0 0;
+}
+
+.tarjetas {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  flex: 1;
+  min-width: 250px;
+  background: #e3f2fd;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.titulo-tarjeta {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 0.5rem 0;
+}
+
+.subtitulo-tarjeta {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0;
+}
+
+.funcionalidades {
+  margin-top: 1rem;
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.titulo-funcionalidades {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla td {
+  padding: 0.75rem 1rem;
+  background: #c8e6c9;
+  border: none;
+}
+
+.tabla tr:first-child td {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.tabla tr:last-child td {
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  :host {
+    padding: 1rem;
+  }
+
+  .nombre {
+    font-size: 1.75rem;
+  }
+
+  .subtitulo {
+    font-size: 0.9rem;
+  }
+
+  .tarjetas {
+    flex-direction: column;
+  }
+
+  .tarjeta {
+    min-width: 100%;
+  }
+
+  .titulo-tarjeta {
+    font-size: 1.25rem;
+  }
+
+  .funcionalidades {
+    padding: 1rem;
+  }
+
+  .titulo-funcionalidades {
+    font-size: 1.1rem;
+  }
+
+  .tabla td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nombre {
+    font-size: 1.5rem;
+  }
+
+  .tarjeta {
+    padding: 1rem;
+  }
+
+  .titulo-tarjeta {
+    font-size: 1.1rem;
+  }
+
+  .subtitulo-tarjeta {
+    font-size: 0.8rem;
+  }
+}
